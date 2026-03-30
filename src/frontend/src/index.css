@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "BricolageGrotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* BlindSpark Dark Navy Theme */
+    --background: 0.115 0.026 262;
+    --foreground: 0.97 0.012 278;
+    --card: 0.15 0.03 258;
+    --card-foreground: 0.97 0.012 278;
+    --popover: 0.17 0.03 258;
+    --popover-foreground: 0.97 0.012 278;
+    --primary: 0.62 0.22 18;
+    --primary-foreground: 0.98 0.005 0;
+    --secondary: 0.22 0.028 254;
+    --secondary-foreground: 0.97 0.012 278;
+    --muted: 0.19 0.025 256;
+    --muted-foreground: 0.72 0.025 258;
+    --accent: 0.62 0.22 18;
+    --accent-foreground: 0.98 0.005 0;
+    --destructive: 0.6 0.22 22;
+    --destructive-foreground: 0.98 0.005 0;
+    --border: 0.22 0.03 254;
+    --input: 0.22 0.03 254;
+    --ring: 0.62 0.22 18;
+    --chart-1: 0.62 0.22 18;
+    --chart-2: 0.6 0.18 290;
+    --chart-3: 0.65 0.2 200;
+    --chart-4: 0.7 0.18 140;
+    --chart-5: 0.68 0.2 55;
+    --sidebar: 0.15 0.03 258;
+    --sidebar-foreground: 0.97 0.012 278;
+    --sidebar-primary: 0.62 0.22 18;
+    --sidebar-primary-foreground: 0.98 0.005 0;
+    --sidebar-accent: 0.22 0.028 254;
+    --sidebar-accent-foreground: 0.97 0.012 278;
+    --sidebar-border: 0.22 0.03 254;
+    --sidebar-ring: 0.62 0.22 18;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "BricolageGrotesque", "Inter", system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: radial-gradient(
+      ellipse at 60% 40%,
+      oklch(0.62 0.22 18 / 0.35) 0%,
+      oklch(0.55 0.18 35 / 0.25) 30%,
+      oklch(0.3 0.08 262 / 0.5) 70%,
+      oklch(0.115 0.026 262) 100%
+    );
+  }
+
+  .gradient-card-glow {
+    background: linear-gradient(
+      135deg,
+      oklch(0.17 0.032 258) 0%,
+      oklch(0.15 0.028 255) 100%
+    );
+  }
+
+  .text-coral {
+    color: oklch(0.62 0.22 18);
+  }
+
+  .bg-coral {
+    background-color: oklch(0.62 0.22 18);
+  }
+
+  .border-coral {
+    border-color: oklch(0.62 0.22 18);
+  }
+
+  .pill {
+    border-radius: 9999px;
+  }
+
+  .card-surface {
+    background: oklch(0.15 0.03 258);
+    border: 1px solid oklch(0.22 0.03 254);
+    border-radius: 12px;
+  }
+
+  .spark-glow {
+    box-shadow: 0 0 20px oklch(0.62 0.22 18 / 0.3), 0 0 40px
+      oklch(0.62 0.22 18 / 0.15);
+  }
+}
